@@ -1,0 +1,9 @@
+:root {
+  --color-primario: #7b1e3a;
+  --color-sidebar: #1f2937;
+}
+
+body {
+  font-family: 'Instrument Sans', sans-serif;
+  background: #f4f6f9;
+}
