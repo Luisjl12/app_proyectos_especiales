@@ -14,6 +14,7 @@ return Application::configure(basePath: dirname(__DIR__))
     )
     ->withMiddleware(function (Middleware $middleware): void {
         $middleware->web(append: [HandleInertiaRequests::class]); 
+        //$middleware->alias(['rol'=>\App\Http\Middleware])
     })
     
     ->withExceptions(function (Exceptions $exceptions): void {
