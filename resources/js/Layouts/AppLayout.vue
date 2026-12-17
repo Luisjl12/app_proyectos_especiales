@@ -9,8 +9,14 @@ import { Link } from '@inertiajs/vue3'
       <nav class="nav flex-column">
         <Link href="/dashboard" class="nav-link text-white">Dashboard</Link>
       </nav>
+      <div class="mt-4 all">
+        {{ $page.props.auth.user?.name }} ({{ $page.props.auth.user?.rol }})
+      </div>
+      <Link href="/logout" method="POST" as="button" class="btn btn-outline-light btn-sm mt-2">
+        Cerrar Sesión
+      </Link>
     </aside>
-    <main class="flex-grow-1 p-4 bg-light">
+    <main class="flex-grow-1 p-4 bg-ligth">
       <slot />
     </main>
   </div>
